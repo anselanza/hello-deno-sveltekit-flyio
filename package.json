@@ -27,6 +27,7 @@
 		"prettier-plugin-svelte": "^3.3.3",
 		"sass-embedded": "^1.92.1",
 		"svelte": "^5.0.0",
+		"svelte-adapter-deno": "^0.9.1",
 		"svelte-check": "^4.0.0",
 		"typescript": "^5.0.0",
 		"typescript-eslint": "^8.20.0",
