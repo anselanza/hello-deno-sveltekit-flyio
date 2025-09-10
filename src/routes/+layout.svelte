@@ -10,7 +10,7 @@
 
 {@render children?.()}
 
-<style lang="css">
+<style lang="scss">
 	:global(*) {
 		font-family: monospace;
 	}
